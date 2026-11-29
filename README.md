@@ -1,6 +1,6 @@
 # Open Source Higgsfield [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-There are 117 open-source Higgsfield AI alternatives in this list: 110 GitHub projects from ComfyUI's #OpenSourceHiggsfield challenge (October 2026), 16 of them prize winners, and 7 older ones. They cover character swap, effects, camera re-shoots, films and full studios.
+There are 118 open-source Higgsfield AI alternatives in this list: 110 GitHub projects from ComfyUI's #OpenSourceHiggsfield challenge (October 2026), 16 of them prize winners, and 8 older ones. They cover character swap, effects, camera re-shoots, films and full studios.
 
 This is an unofficial community list. It is not affiliated with or endorsed by Higgsfield or Comfy.
 
@@ -26,10 +26,10 @@ Open-source tools by [Jutsu Studio](https://jutsustudio.com/) for Higgsfield and
 
 | | |
 | --- | --- |
-| Projects | 117: 110 from the challenge, 7 older |
+| Projects | 118: 110 from the challenge, 8 older |
 | Prize winners | 16, Best Overall: [ComfyUI Panorama Stickers](https://github.com/nomadoor/ComfyUI-Panorama-Stickers) ([Winners](#winners)) |
 | Most starred challenge project | [OPENjutsu](https://github.com/D3voz/openjutsu), ★ 2,485 |
-| Licenses | MIT 70, Apache-2.0 23, GPL-3.0 11, none 7, AGPL-3.0 6 |
+| Licenses | MIT 70, Apache-2.0 23, GPL-3.0 11, none 7, AGPL-3.0 7 |
 | Stars and licenses as of | 2026-11-19 |
 | Machine-readable data | [data/projects.json](data/projects.json) |
 | Rebuild | `node scripts/build.mjs` |
@@ -48,7 +48,7 @@ Open-source tools by [Jutsu Studio](https://jutsustudio.com/) for Higgsfield and
 | [Ads and UGC](#ads-and-ugc) | 5 | [Open Ads Studio](https://github.com/jhoard/open-ads-studio), ★ 6 |
 | [Characters and datasets](#characters-and-datasets) | 4 | [comfyui-sameface](https://github.com/fixed-42/comfyui-sameface), ★ 14 |
 | [Canvases, front ends and tools](#canvases-front-ends-and-tools) | 14 | [ComfyArt](https://github.com/jtydhr88/ComfyArt), ★ 584 |
-| [Beyond the challenge](#beyond-the-challenge) | 7 | [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI), ★ 35,340 |
+| [Beyond the challenge](#beyond-the-challenge) | 8 | [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI), ★ 35,340 |
 
 ## The challenge
 
@@ -277,6 +277,7 @@ Older open-source Higgsfield alternatives on GitHub, most of them cloud front en
 - [HeliosGen](https://github.com/SegFault42/HeliosGen) - Tauri desktop app with a Mac build; generations through kie.ai. ★ 3,432 · no license
 - [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) - Lightricks' own desktop app for running LTX video models locally. ★ 2,297 · Apache-2.0
 - [BeatDesign](https://github.com/BeatAPI/BeatDesign) - Local web workspace on Node.js; generations through BeatAPI. ★ 368 · Apache-2.0
+- [Off Grid AI Desktop](https://github.com/off-grid-ai/OGAD) - Private desktop AI studio for macOS, Windows and Linux: image and video generation, chat and voice run on your own machine with local open-weights models, no cloud or account. ★ 179 · AGPL-3.0
 - [Jutsu Studio for Windows and Linux](https://github.com/jutsuhq/higgsfield-desktop) - Higgsfield desktop app for Windows and Linux on Tauri: Seedance, Kling, Genjutsu and the other models with your own account or API key, a queue that runs in the background and a library on your disk. Made by the maintainers of this list. ★ 5 · MIT
 - [Kawarimi](https://github.com/jutsuhq/kawarimi-local-character-swap) - Local character swap for Windows and Linux on Wan 2.2 Animate through ComfyUI. Made by the maintainers of this list. ★ 4 · MIT
 
