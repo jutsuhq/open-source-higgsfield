@@ -764,6 +764,13 @@
       "post": null
     },
     {
+      "repo": "off-grid-ai/OGAD",
+      "name": "Off Grid AI Desktop",
+      "category": "beyond",
+      "summary": "Private desktop AI studio for macOS, Windows and Linux: image and video generation, chat and voice run on your own machine with local open-weights models, no cloud or account.",
+      "post": null
+    },
+    {
       "repo": "jutsuhq/higgsfield-desktop",
       "name": "Jutsu Studio for Windows and Linux",
       "category": "beyond",
