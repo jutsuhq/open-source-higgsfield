@@ -778,6 +778,13 @@
       "post": null
     },
     {
+      "repo": "l-portet/higgsfree",
+      "name": "higgsfree",
+      "category": "beyond",
+      "summary": "Next.js web studio with a hosted site: Veo, Kling, Seedance, Nano Banana Pro and more on your own OpenRouter, fal or kie.ai key, at provider price. Keys and library stay in the browser.",
+      "post": null
+    },
+    {
       "repo": "szprivate/agentY",
       "name": "agentY",
       "category": "studios",
