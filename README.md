@@ -1,6 +1,6 @@
 # Open Source Higgsfield [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-There are 117 open-source Higgsfield AI alternatives in this list: 110 GitHub projects from ComfyUI's #OpenSourceHiggsfield challenge (October 2026), 16 of them prize winners, and 7 older ones. They cover character swap, effects, camera re-shoots, films and full studios.
+There are 138 open-source Higgsfield AI alternatives in this list: 129 GitHub projects from ComfyUI's #OpenSourceHiggsfield challenge (October 2026), 16 of them prize winners, and 9 older ones. They cover character swap, effects, camera re-shoots, films and full studios.
 
 This is an unofficial community list. It is not affiliated with or endorsed by Higgsfield or Comfy.
 
@@ -22,10 +22,10 @@ Open-source tools by [Jutsu Studio](https://jutsustudio.com/) for Higgsfield and
 
 | | |
 | --- | --- |
-| Projects | 117: 110 from the challenge, 7 older |
+| Projects | 138: 129 from the challenge, 9 older |
 | Prize winners | 16, Best Overall: [ComfyUI Panorama Stickers](https://github.com/nomadoor/ComfyUI-Panorama-Stickers) ([Winners](#winners)) |
-| Most starred challenge project | [OPENjutsu](https://github.com/D3voz/openjutsu), ★ 2,827 |
-| Licenses | MIT 70, Apache-2.0 22, GPL-3.0 11, none 8, AGPL-3.0 6 |
+| Most starred challenge project | [OPENjutsu](https://github.com/D3voz/openjutsu), ★ 2,828 |
+| Licenses | MIT 81, Apache-2.0 24, GPL-3.0 15, AGPL-3.0 9, none 9 |
 | Stars and licenses as of | 2026-12-07 |
 | Machine-readable data | [data/projects.json](data/projects.json) |
 | Rebuild | `node scripts/build.mjs` |
@@ -36,15 +36,15 @@ Open-source tools by [Jutsu Studio](https://jutsustudio.com/) for Higgsfield and
 
 | Category | Projects | Most starred |
 | --- | --- | --- |
-| [Character swap (Openjutsu)](#character-swap-openjutsu) | 14 | [OPENjutsu](https://github.com/D3voz/openjutsu), ★ 2,827 |
-| [All-in-one studios](#all-in-one-studios) | 27 | [Freefield](https://github.com/neuregex/freefield), ★ 2,026 |
-| [Effects and VFX](#effects-and-vfx) | 15 | [Paint a Plate](https://github.com/AInVFX/ainvfx-paintaplate), ★ 265 |
+| [Character swap (Openjutsu)](#character-swap-openjutsu) | 15 | [OPENjutsu](https://github.com/D3voz/openjutsu), ★ 2,828 |
+| [All-in-one studios](#all-in-one-studios) | 30 | [Freefield](https://github.com/neuregex/freefield), ★ 2,029 |
+| [Effects and VFX](#effects-and-vfx) | 19 | [Paint a Plate](https://github.com/AInVFX/ainvfx-paintaplate), ★ 265 |
 | [Camera, reshoot and previs](#camera-reshoot-and-previs) | 17 | [ComfyUI Panorama Stickers](https://github.com/nomadoor/ComfyUI-Panorama-Stickers), ★ 368 |
-| [Films, music videos and stories](#films-music-videos-and-stories) | 14 | [Imagination Studio](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman), ★ 1,340 |
-| [Ads and UGC](#ads-and-ugc) | 5 | [Open Ads Studio](https://github.com/jhoard/open-ads-studio), ★ 8 |
-| [Characters and datasets](#characters-and-datasets) | 4 | [comfyui-sameface](https://github.com/fixed-42/comfyui-sameface), ★ 15 |
-| [Canvases, front ends and tools](#canvases-front-ends-and-tools) | 14 | [ComfyArt](https://github.com/jtydhr88/ComfyArt), ★ 691 |
-| [Beyond the challenge](#beyond-the-challenge) | 7 | [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI), ★ 38,041 |
+| [Films, music videos and stories](#films-music-videos-and-stories) | 22 | [Imagination Studio](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman), ★ 1,340 |
+| [Ads and UGC](#ads-and-ugc) | 6 | [Chuck S.I.](https://github.com/ChuckGPTX/massless), ★ 41 |
+| [Characters and datasets](#characters-and-datasets) | 5 | [ZenTrainer](https://github.com/Nynxz/ZenTrainer), ★ 103 |
+| [Canvases, front ends and tools](#canvases-front-ends-and-tools) | 15 | [ComfyArt](https://github.com/jtydhr88/ComfyArt), ★ 691 |
+| [Beyond the challenge](#beyond-the-challenge) | 9 | [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI), ★ 38,057 |
 
 ## The challenge
 
@@ -71,7 +71,7 @@ Prizes as listed on [Comfy's winners page](https://comfy.org/open-source-higgsfi
 | [CreativeField](https://github.com/rhymeas/Creativefield) | Built with FLUX bonus ($500 in credits) | Creative studio on ComfyUI: keyframe animation, grey-block scenes made real, character swap, video with sound, pictures, 3D and an AI photo editor. Local or on your Comfy credits. | 79 |
 | [Genobi](https://github.com/koshimazaki/genobi) | Built with FLUX bonus ($250 in credits); Honorable mention | Voice-first video studio you direct by talking or through your own agent: scene building, sound, generation and editing in one project, local or cloud models. | 32 |
 | [H3 Motion](https://github.com/PxTicks/h3-motion) | Built with MiniMax H3 bonus ($1,000 in credits); Honorable mention | Lift a subject out of a photo and drag it along a path into motion, or mask part of a video and change what happens inside; MiniMax H3 animates it with sound, open weights only. | 175 |
-| [Freefield](https://github.com/neuregex/freefield) | Honorable mention | Higgsfield-style studio of image, video, VFX and audio apps, each one a ComfyUI workflow on open weights in its own folder; runs on Modal or your own GPU. | 2,026 |
+| [Freefield](https://github.com/neuregex/freefield) | Honorable mention | Higgsfield-style studio of image, video, VFX and audio apps, each one a ComfyUI workflow on open weights in its own folder; runs on Modal or your own GPU. | 2,029 |
 | [Henge](https://github.com/alisson-anjos/Henge) | Honorable mention | Video studio on ComfyUI and MiniMax H3: character swap, motion transfer, head swap and sharpening from one guide video and a few pictures, locally or on RunPod. | 154 |
 | [Reshoot 4D](https://github.com/itsmetamike/reshoot-4d) | Honorable mention | Reshoot any video in 4D: capture the person and scene, set a new camera path in a 4D editor inside ComfyUI, and LTX re-renders the shot. Local, open weights. | 136 |
 | [Sonder Editor](https://github.com/SonderSaid/ComfyUI-Sonder-Editor) | Honorable mention | Timeline video editor for ComfyUI: arrange scenes, prompts, keyframes and references, generate any range with your own workflow and compare takes. | 59 |
@@ -84,21 +84,21 @@ Prizes as listed on [Comfy's winners page](https://comfy.org/open-source-higgsfi
 
 | Project | What it does | Stars | License |
 | --- | --- | --- | --- |
-| [OPENjutsu](https://github.com/D3voz/openjutsu) | The Comfy team's open-source Genjutsu-style character and object swap: drop a video and a photo, press Generate. Also changes hair or clothes, removes objects or moves the person to a new place. | 2,827 | MIT |
-| [Freefield](https://github.com/neuregex/freefield) | Higgsfield-style studio of image, video, VFX and audio apps, each one a ComfyUI workflow on open weights in its own folder; runs on Modal or your own GPU. | 2,026 | MIT |
+| [OPENjutsu](https://github.com/D3voz/openjutsu) | The Comfy team's open-source Genjutsu-style character and object swap: drop a video and a photo, press Generate. Also changes hair or clothes, removes objects or moves the person to a new place. | 2,828 | MIT |
+| [Freefield](https://github.com/neuregex/freefield) | Higgsfield-style studio of image, video, VFX and audio apps, each one a ComfyUI workflow on open weights in its own folder; runs on Modal or your own GPU. | 2,029 | MIT |
 | [Imagination Studio](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman) | Local film studio for Windows, Mac and NVIDIA Linux: plan a film like a crew, generate pictures, video with sound, voices and music, then edit and export. | 1,340 | Apache-2.0 |
 | [ComfyArt](https://github.com/jtydhr88/ComfyArt) | Free design canvas on your own ComfyUI: an infinite tldraw canvas with a design agent; image, video, audio and 3D run locally. | 691 | MIT |
+| [NodeTool](https://github.com/nodetool-ai/nodetool) | Desktop AI studio for macOS, Windows and Linux: an agent turns one sentence into a storyboarded short film on a timeline where any shot can be redone, on your own API keys or local models. | 685 | AGPL-3.0 |
 | [ComfyUI Panorama Stickers](https://github.com/nomadoor/ComfyUI-Panorama-Stickers) | Place images, videos and 3D in a 360° panorama, shoot it from any viewpoint with keyframed cameras, fix the shot with an image model and put it back. | 368 | MIT |
+| [Fuobe](https://github.com/workingprototype/Fuobe) | Creative studio on ComfyUI with 108 camera motions, 255 effects and 132 one-click apps for images, video, 3D and audio, on open weights on your own GPU or with your own fal or Replicate key. | 269 | MIT |
 | [Paint a Plate](https://github.com/AInVFX/ainvfx-paintaplate) | Paint on the first frame of a VFX plate to erase, add or relight, and the edit carries through the shot; paint smoke and fire on a blank plate. Exports in the plate's own format, open weights only. | 265 | Apache-2.0 |
+| [H3 Continuity](https://github.com/KadoBOT/ComfyUI-H3-Continuity-Studio) | ComfyUI node pack and timeline studio for multi-shot MiniMax H3 video: visual memory across scenes and angles, story writing, and non-destructive fixes to any range of a rendered clip. | 232 | MIT |
 | [OpenField](https://github.com/wexloops/openfield) | Studio for video, stills and 3D on your own GPU: every app is a ComfyUI workflow with a screen on top, open weights only. | 229 | none |
 | [Open Source Canvas](https://github.com/raph651/open-source-canvas) | Node canvas that runs ComfyUI workflows. | 193 | MIT |
+| [IV Studio](https://github.com/hollisorg/iv-studio) | Free desktop app for Windows, Mac and Linux that makes short films with MiniMax H3 on your own ComfyUI: recurring actors with a face and voice, quick previews, music, dialogue and a final cut. RunPod, Modal or Comfy Cloud if you lack a GPU. | 180 | MIT |
 | [H3 Motion](https://github.com/PxTicks/h3-motion) | Lift a subject out of a photo and drag it along a path into motion, or mask part of a video and change what happens inside; MiniMax H3 animates it with sound, open weights only. | 175 | AGPL-3.0 |
 | [comfy-openjutsu](https://github.com/Comfy-Org/comfy-openjutsu) | Official clonable character-swap app and development guide from Comfy: upload a clip and a character image, get a 5 to 15 second part back with the character in it. | 172 | MIT |
-| [ComfyUI-Continuity](https://github.com/roadmaus/ComfyUI-Continuity) | One node for AI video and stills: write a prompt, attach media with @ and press Render; six model families, all local through ComfyUI core. | 161 | MIT |
-| [Henge](https://github.com/alisson-anjos/Henge) | Video studio on ComfyUI and MiniMax H3: character swap, motion transfer, head swap and sharpening from one guide video and a few pictures, locally or on RunPod. | 154 | MIT |
-| [Reshoot 4D](https://github.com/itsmetamike/reshoot-4d) | Reshoot any video in 4D: capture the person and scene, set a new camera path in a 4D editor inside ComfyUI, and LTX re-renders the shot. Local, open weights. | 136 | AGPL-3.0 |
-| [OpenKatana](https://github.com/rk0neki/OpenKatana) | Agent-driven video editing with a studio UI, ComfyUI Apps, a CLI and an MCP server. | 101 | Apache-2.0 |
-| [CreatorOS Studio](https://github.com/thePloggy/CreatorOS-Studio) | Self-hosted studio for one recurring character, from a one-line brief to a finished reel: camera moves, effects, talking avatars, motion transfer and a video editor. | 97 | Apache-2.0 |
+| [MiniMaxH3-Studio](https://github.com/rookiestar28/MiniMaxH3-Studio) | MiniMax H3 studio in a ComfyUI sidebar: build an inspectable prompt, generate clips with the official H3 workflows, plan a longer video and cut it in a built-in editor. | 170 | Apache-2.0 |
 
 ## Contents
 
@@ -118,14 +118,15 @@ Prizes as listed on [Comfy's winners page](https://comfy.org/open-source-higgsfi
 
 Open-source takes on Higgsfield Genjutsu: replace the person in a video with a character from one image and keep the camera, motion and sound.
 
-- [OPENjutsu](https://github.com/D3voz/openjutsu) - The Comfy team's open-source Genjutsu-style character and object swap: drop a video and a photo, press Generate. Also changes hair or clothes, removes objects or moves the person to a new place. ★ 2,827 · MIT · [launch post](https://x.com/Devozikjr/status/2115078855321141502)
+- [OPENjutsu](https://github.com/D3voz/openjutsu) - The Comfy team's open-source Genjutsu-style character and object swap: drop a video and a photo, press Generate. Also changes hair or clothes, removes objects or moves the person to a new place. ★ 2,828 · MIT · [launch post](https://x.com/Devozikjr/status/2115078855321141502)
 - [comfy-openjutsu](https://github.com/Comfy-Org/comfy-openjutsu) - Official clonable character-swap app and development guide from Comfy: upload a clip and a character image, get a 5 to 15 second part back with the character in it. ★ 172 · MIT
 - [Henge](https://github.com/alisson-anjos/Henge) - Video studio on ComfyUI and MiniMax H3: character swap, motion transfer, head swap and sharpening from one guide video and a few pictures, locally or on RunPod. 🏆 Honorable mention · ★ 154 · MIT
 - [Body Double](https://github.com/lucataco/open-source-higgsfield) - Same take, new cast: swaps the actors in a clip with open-weights models only. ★ 79 · Apache-2.0 · [launch post](https://x.com/lucataco/status/2116050693601558608)
 - [H3 Recast](https://github.com/Bambushu/h3-recast) - Swaps up to three people in an existing clip in one pass with MiniMax H3 and a BFS LoRA, keeping the motion, set and audio; optional FaceRefine lip pass, 16 GB VRAM and 64 GB RAM. ★ 57 · MIT · [launch post](https://www.reddit.com/r/comfyui/comments/1x9n0dl/h3_recast_swap_up_to_3_people_in_a_clip_in_one/)
+- [OpenCast Studio](https://github.com/akatz-labs/opencast-studio) - App for character reference sheets, character swaps and motion transfer on your own workstation or a GPU machine over SSH, with its own Krea 2 LoRA for portraits. ★ 39 · MIT
 - [Open Jutsu Studio](https://github.com/lvsas/OpenJutsuStudio) - Video studio that puts your characters into real footage on your own ComfyUI, reopens an H3 take to continue the story and exports a vertical before/after reel. ★ 19 · Apache-2.0 · [launch post](https://www.reddit.com/r/comfyui/comments/1xjette/open_jutsu_studio_put_your_characters_into_real/)
 - [Swapjutsu](https://github.com/jutsuhq/swapjutsu-seedance-character-swap) - Free Mac app that swaps a character into any video: prepares the clip on the Mac with Vision, Core ML and MLX, then renders on Seedance 2.5 through Comfy or on your own ComfyUI with Wan 2.2 Animate. ★ 12 · MIT · [launch post](https://x.com/itsnex1s/status/2112238675396354545)
-- [openjutsu (SydFloyd)](https://github.com/SydFloyd/openjutsu) - Genjutsu alternative on ComfyUI with open-weights models only. ★ 10 · Apache-2.0
+- [openjutsu (SydFloyd)](https://github.com/SydFloyd/openjutsu) - Genjutsu alternative on ComfyUI with open-weights models only. ★ 11 · Apache-2.0
 - [ComfyUI H3 one-click swap](https://github.com/D3voz/comfyui-h3-oneclick-swap) - ComfyUI nodes for MiniMax H3 character and object swaps with tracked-person matching. ★ 8 · MIT
 - [Kagami](https://github.com/demoncase/kagami) - Open-source version of Higgsfield Genjutsu. ★ 7 · MIT · [launch post](https://x.com/demoncase/status/2114914686663598506)
 - [OpenJutsu (fetchloom)](https://github.com/fetchloom/OpenJutsu) - Web-based video-to-video studio inspired by Genjutsu, self-hostable, with motion transfer. ★ 2 · MIT
@@ -137,7 +138,9 @@ Open-source takes on Higgsfield Genjutsu: replace the person in a video with a c
 
 Higgsfield-style apps with many tools behind one screen: effects, camera moves, characters and editing, on your own GPU or Comfy Cloud.
 
-- [Freefield](https://github.com/neuregex/freefield) - Higgsfield-style studio of image, video, VFX and audio apps, each one a ComfyUI workflow on open weights in its own folder; runs on Modal or your own GPU. 🏆 Honorable mention · ★ 2,026 · MIT
+- [Freefield](https://github.com/neuregex/freefield) - Higgsfield-style studio of image, video, VFX and audio apps, each one a ComfyUI workflow on open weights in its own folder; runs on Modal or your own GPU. 🏆 Honorable mention · ★ 2,029 · MIT
+- [NodeTool](https://github.com/nodetool-ai/nodetool) - Desktop AI studio for macOS, Windows and Linux: an agent turns one sentence into a storyboarded short film on a timeline where any shot can be redone, on your own API keys or local models. ★ 685 · AGPL-3.0
+- [Fuobe](https://github.com/workingprototype/Fuobe) - Creative studio on ComfyUI with 108 camera motions, 255 effects and 132 one-click apps for images, video, 3D and audio, on open weights on your own GPU or with your own fal or Replicate key. ★ 269 · MIT
 - [OpenField](https://github.com/wexloops/openfield) - Studio for video, stills and 3D on your own GPU: every app is a ComfyUI workflow with a screen on top, open weights only. ★ 229 · no license · [launch post](https://x.com/strangelooptv/status/2115577068541125062)
 - [OpenKatana](https://github.com/rk0neki/OpenKatana) - Agent-driven video editing with a studio UI, ComfyUI Apps, a CLI and an MCP server. ★ 101 · Apache-2.0 · [launch post](https://x.com/rk0neki/status/2113466389545841002)
 - [CreatorOS Studio](https://github.com/thePloggy/CreatorOS-Studio) - Self-hosted studio for one recurring character, from a one-line brief to a finished reel: camera moves, effects, talking avatars, motion transfer and a video editor. ★ 97 · Apache-2.0
@@ -145,11 +148,12 @@ Higgsfield-style apps with many tools behind one screen: effects, camera moves, 
 - [Blocksfield](https://github.com/Hcoder10/blocksfield) - Open-source Higgsfield Games: type a pitch, get a playable three.js browser game or a Roblox place; local open-weights models code it and ComfyUI makes the art, music and sound on one RTX 5090. 🏆 Most Innovative · ★ 59 · MIT
 - [agentY](https://github.com/szprivate/agentY) - AI agent inside ComfyUI: describe the result and it picks or builds the workflow, runs it and puts the output on your canvas; any LLM, fully local with Ollama, plus a built-in image, video and 3D viewer, Atlas worlds and Gaussian splats. ★ 54 · MIT · [launch post](https://youtu.be/4vtsBWx3Q9k)
 - [Backlot](https://github.com/Arfolomew/backlot) - Open-source Higgsfield that runs on a 16 GB card with local open-weights video. ★ 48 · MIT · [launch post](https://x.com/Arfolomew/status/2112257381589491971)
+- [MOGFIELD](https://github.com/Trenchplanet/mogfield) - Simple all-in-one video and image studio: add a video or a few pictures, pick a look, press Generate. Runs on Comfy Cloud with a Comfy API key or on your own ComfyUI. ★ 39 · MIT
 - [Genobi](https://github.com/koshimazaki/genobi) - Voice-first video studio you direct by talking or through your own agent: scene building, sound, generation and editing in one project, local or cloud models. 🏆 Built with FLUX bonus ($250 in credits); Honorable mention · ★ 32 · MIT
 - [Director's Cut](https://github.com/leonardofrito/Directors-Cut) - Local asset library and reference-to-video studio for ComfyUI. ★ 26 · MIT · [launch post](https://x.com/oLeonardoFrito/status/2114819677386088802)
 - [EasyComfee](https://github.com/sintetizacom/easycomfee) - Higgsfield-style studio on ComfyUI: image, video and LTX VFX. ★ 24 · MIT · [launch post](https://x.com/sintetizacom/status/2115884037902393594)
+- [Aftertake](https://github.com/ItsSNOWMOBILE/aftertake) - Local video studio on open-weight models and native ComfyUI workflows: generate shots, recast characters, paint effects onto real footage and cut the film, with Comfy Cloud optional per studio. ★ 23 · MIT
 - [OpenSourceHiggsfield](https://github.com/kevin9327/OpenSourceHiggsfield) - Three-in-one cinema and video studio on open weights. ★ 17 · MIT
-- [HyperKut Studio](https://github.com/MajoorWaldi/HyperKut-Studio) - Local ComfyUI video studio for creating, remixing and editing video. ★ 12 · MIT
 - [Cheapsfield](https://github.com/dougliell/Cheapsfield) - Fully local, open-weights creative studio for Windows with Higgsfield-style apps. ★ 11 · Apache-2.0
 - [MarcoStudio](https://github.com/NeoMarcoPolo/marcostudio) - 13 image and video tools on your own ComfyUI with open-weights models. ★ 10 · MIT
 - [Comfield](https://github.com/synthetic-ape/comfield) - Higgsfield-style creative studio for AI images and video on ComfyUI. ★ 8 · MIT · [launch post](https://x.com/synthetic_ape/status/2111116405890330982)
@@ -171,8 +175,12 @@ One-tap viral effects and plate-preserving VFX, the open version of Higgsfield p
 
 - [Paint a Plate](https://github.com/AInVFX/ainvfx-paintaplate) - Paint on the first frame of a VFX plate to erase, add or relight, and the edit carries through the shot; paint smoke and fire on a blank plate. Exports in the plate's own format, open weights only. 🏆 Open Weights Only; VFX Workflow Built with LTX bonus · ★ 265 · Apache-2.0
 - [H3 Motion](https://github.com/PxTicks/h3-motion) - Lift a subject out of a photo and drag it along a path into motion, or mask part of a video and change what happens inside; MiniMax H3 animates it with sound, open weights only. 🏆 Built with MiniMax H3 bonus ($1,000 in credits); Honorable mention · ★ 175 · AGPL-3.0
+- [Tessera](https://github.com/hashu786/ComfyUI-Tessera) - Video upscaler for ComfyUI on MiniMax H3: refines a clip tile by tile into 2K, 4K or 8K on one consumer GPU at any length. ★ 121 · MIT
+- [Comfy Pro Alpha Generator](https://github.com/rik-python/ComfyUI-Comfy-Pro-Alpha-Generator) - One ComfyUI node for VFX roto: click a subject, get a production alpha matte with clean hair and motion-blur edges. SAM3 picks what to matte, LTX-2.5 generates the edge. Native 4K, EXR out. ★ 63 · GPL-3.0 · [launch post](https://www.linkedin.com/feed/update/urn:li:activity:7521344537626312706/)
+- [MatteDesk](https://github.com/fishfinger44/MatteDesk) - Local matte and roto tool for Windows and NVIDIA: repairs damaged plate frames and cuts out several objects across a whole shot with SAM3, MatAnyone2 and LTX-2.5 Alpha Gen, with export to Nuke and After Effects. ★ 53 · GPL-3.0
 - [SpEdE](https://github.com/Burgstall-labs/ComfyUI-SpEdE) - Click an object in a Gaussian splat, then remove, replace or restyle it. 🏆 Honorable mention · ★ 45 · AGPL-3.0 · [launch post](https://x.com/TheBurgstall/status/2115895644426834025)
 - [Seam](https://github.com/jdnichollsc/seam) - Two shots in, one AI transition out: smoke, water and more. ★ 29 · MIT · [launch post](https://x.com/jdnichollsc/status/2116019265275150774)
+- [KESHIKI VFX Studio](https://github.com/pavlovfilmdirector/ComfyUI-VFX-Suite) - Local VFX studio inside ComfyUI on open weights: masks, depth, pose and camera track from your footage, 3D blocking, new backgrounds and characters with LTX-2.5, then composite, relight and dub. Tuned for 24 GB of VRAM. ★ 24 · GPL-3.0
 - [Element Forge](https://github.com/Zitroffi/comfyui-element-forge) - AI VFX elements for your own footage: LTX-2.5 generates fire, lightning, smoke or particles, then Element Forge tracks, lights and layers them into the shot so they stay editable. ★ 18 · MIT · [launch post](https://www.reddit.com/r/comfyui/comments/1xjj8t8/element_forge_editable_ai_vfx_for_real_footage/)
 - [FreeField](https://github.com/phatstraws/freefield) - Higgsfield-style viral effects as ComfyUI workflows: one photo in, one shareable clip out. ★ 14 · MIT · [launch post](https://x.com/droppedmyza/status/2113669761762726058)
 - [Pickups](https://github.com/thekhoma/pickups) - Video app on top of ComfyUI: pick a shot and change the weather, the lighting or what is in the frame. ★ 12 · MIT
@@ -212,8 +220,16 @@ Re-shoot a clip from a new angle, plan camera moves in 3D, or check that a rende
 From a logline, a song or a document to a finished video.
 
 - [Imagination Studio](https://github.com/Keys-Wasserman/Imagination-Studio-by-keys-Wasserman) - Local film studio for Windows, Mac and NVIDIA Linux: plan a film like a crew, generate pictures, video with sound, voices and music, then edit and export. 🏆 Most Viral · ★ 1,340 · Apache-2.0
+- [H3 Continuity](https://github.com/KadoBOT/ComfyUI-H3-Continuity-Studio) - ComfyUI node pack and timeline studio for multi-shot MiniMax H3 video: visual memory across scenes and angles, story writing, and non-destructive fixes to any range of a rendered clip. ★ 232 · MIT
+- [IV Studio](https://github.com/hollisorg/iv-studio) - Free desktop app for Windows, Mac and Linux that makes short films with MiniMax H3 on your own ComfyUI: recurring actors with a face and voice, quick previews, music, dialogue and a final cut. RunPod, Modal or Comfy Cloud if you lack a GPU. ★ 180 · MIT
+- [MiniMaxH3-Studio](https://github.com/rookiestar28/MiniMaxH3-Studio) - MiniMax H3 studio in a ComfyUI sidebar: build an inspectable prompt, generate clips with the official H3 workflows, plan a longer video and cut it in a built-in editor. ★ 170 · Apache-2.0
+- [H3MD Director](https://github.com/1113800942/comfy-h3md-director) - ComfyUI nodes for long MiniMax H3 video, 2+ minutes at 1080p in one run: a visual shot planner, seamless long takes, motion copy and redrawing only the few seconds that went wrong. ★ 71 · AGPL-3.0
+- [Frameforge](https://github.com/spacesimeco-hue/Chain-Motion-AI-Video-Editor) - Local browser studio for scene-based films on ComfyUI and MiniMax H3: organize references, generate and compare takes, connect motion between segments and export the finished film. ★ 52 · Apache-2.0
 - [Picky](https://github.com/chenthedesignmaker/ComfyUI-Picky) - Render a shot ten ways and keep the one you love. ★ 46 · GPL-3.0 · [launch post](https://x.com/DesignMakerChen/status/2115981756948164708)
+- [Open Cinema Studio](https://github.com/afj176/open-cinema-studio) - Open-weights take on cinema studio apps on ComfyUI: describe the world and the lead, plan shots by size, camera move and look, and it casts, frames, renders LTX video with sound and cuts the film. ★ 43 · MIT
 - [OneShot MV](https://github.com/VisualFrisson/ComfyUI-OneShotMV) - A song and one line about its world in, a lip-synced music video out: it invents the cast, plans the cut by the song's energy and renders every shot locally. 🏆 Honorable mention · ★ 35 · MIT
+- [NovaField](https://github.com/KantLex/NovaField) - Film studio in the browser on top of ComfyUI: write a shot, frame it, render, grade, check and cut it into a film. Builds and validates every graph for you; runs on your GPU or Comfy Cloud. ★ 27 · AGPL-3.0
+- [Kinoloom](https://github.com/harlixay7/Kinoloom) - Local film studio for one Windows PC with an 8 GB NVIDIA card and 64 GB of RAM: write the story, cast the people, render shots with LTX-2.5, MiniMax H3 and Qwen-Image, and join short clips into long takes. ★ 26 · MIT
 - [Mondo Music Video](https://github.com/hodgemann/mondo-music-video) - Music-video studio with an actor protocol and optional MCP tools. ★ 21 · Apache-2.0 · [launch post](https://x.com/mann_hodge/status/2115910199978709476)
 - [MAX EDITOR](https://github.com/xentome/EDITS-WITH-AI) - Music-video edits made shot by shot with MiniMax H3 on your own PC (tested on a 12 GB RTX 3060), with an MCP agent that marks every change it makes. 🏆 Honorable mention · ★ 20 · Apache-2.0
 - [seriesmith](https://github.com/bgstratt/seriesmith) - A series config and markdown episode scripts in, finished episodes out: any shot on any model, on your own GPU or on Comfy's cloud. ★ 9 · MIT
@@ -230,6 +246,7 @@ From a logline, a song or a document to a finished video.
 
 Product ads, UGC-style clips and personalized spots.
 
+- [Chuck S.I.](https://github.com/ChuckGPTX/massless) - Free creative suite for marketing: one product photo in, ads, motion clips, mockups and social posts out, with 58 one-tap presets that render in the browser and open-weight models for video. ★ 41 · MIT
 - [Open Ads Studio](https://github.com/jhoard/open-ads-studio) - Open-weights rebuild of Higgsfield Ads Studio with label-exact, compliance-checked product shots. ★ 8 · Apache-2.0
 - [ComfyField](https://github.com/ergophobian/comfyfield) - Insert your product into proven viral short-form formats and post on schedule. ★ 5 · MIT · [launch post](https://x.com/indefatigabile/status/2116060732353863810)
 - [Reelmatch](https://github.com/vidyabharadwaj03/reelmatch) - Describe a campaign, drop in photos, get a UGC-style ad draft. ★ 3 · MIT
@@ -240,6 +257,7 @@ Product ads, UGC-style clips and personalized spots.
 
 Lock a character look, build LoRA datasets, keep identities consistent.
 
+- [ZenTrainer](https://github.com/Nynxz/ZenTrainer) - Trains LoRAs for characters, styles and video inside ComfyUI on NVIDIA or AMD, with live previews: FLUX, Qwen Image, SDXL, MiniMax H3 and more, and the result shows up in ComfyUI's LoRA loaders. ★ 103 · MIT
 - [comfyui-sameface](https://github.com/fixed-42/comfyui-sameface) - Custom node that measures where an image edit moved the parts of a face and moves them back, on open weights. ★ 15 · no license
 - [Boson](https://github.com/0xMisterBailey/Boson) - Your taste as plain files in git that every next generation reads. ★ 3 · MIT
 - [Character Lock](https://github.com/ZhuEvgeny/Character-lock-comfy) - One reference image in, a locked character look out. ★ 2 · MIT · [launch post](https://x.com/xx0618/status/2116021940309672166)
@@ -252,6 +270,7 @@ Node canvases, web UIs and helpers that put a friendlier face on ComfyUI.
 - [ComfyArt](https://github.com/jtydhr88/ComfyArt) - Free design canvas on your own ComfyUI: an infinite tldraw canvas with a design agent; image, video, audio and 3D run locally. 🏆 Built with FLUX bonus ($1,000 in credits) · ★ 691 · MIT · [launch post](https://x.com/jtydhr88/status/2114927438518219073)
 - [Open Source Canvas](https://github.com/raph651/open-source-canvas) - Node canvas that runs ComfyUI workflows. ★ 193 · MIT · [launch post](https://x.com/RaphaelLiu10/status/2115913910075449637)
 - [ComfyUI-Continuity](https://github.com/roadmaus/ComfyUI-Continuity) - One node for AI video and stills: write a prompt, attach media with @ and press Render; six model families, all local through ComfyUI core. ★ 161 · MIT
+- [DEAS](https://github.com/darksidewalker/DEAS) - Rust and Tauri desktop app for ComfyUI: images with LoRA sets and SAM masking, MiniMax H3 video and music, a prompt forge and model browser in one window, no JSON or browser tabs. ★ 66 · GPL-3.0
 - [Sonder Editor](https://github.com/SonderSaid/ComfyUI-Sonder-Editor) - Timeline video editor for ComfyUI: arrange scenes, prompts, keyframes and references, generate any range with your own workflow and compare takes. 🏆 Honorable mention · ★ 59 · GPL-3.0
 - [H3 Audio Retake Studio](https://github.com/Nebuluss/H3-AudioRetake-studio) - Audio and lip-sync retake studio: select a passage on the waveform, make or import new speech, repair the mouth with MiniMax H3 and export the full video. 🏆 Honorable mention · ★ 27 · MIT
 - [KubaNodes](https://github.com/kubakubkub/ComfyUI_KubaNodes) - Visual toolset for pictures made of parts: projection mapping with regions, per-region diffusion, a director window, and video and 3D scene tools. ★ 17 · GPL-3.0
@@ -268,13 +287,15 @@ Node canvases, web UIs and helpers that put a friendlier face on ComfyUI.
 
 Older open-source Higgsfield alternatives on GitHub, most of them cloud front ends that need someone's API key.
 
-- [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) - Formerly Open-Higgsfield-AI. The biggest web and desktop studio; cloud models through Muapi.ai. ★ 38,041 · MIT
-- [open-higgsfield](https://github.com/wide-trace/open-higgsfield) - Next.js web app with a hosted demo; needs a platform API key. ★ 7,828 · no license
-- [HeliosGen](https://github.com/SegFault42/HeliosGen) - Tauri desktop app with a Mac build; generations through kie.ai. ★ 3,461 · no license
+- [Open-Generative-AI](https://github.com/Anil-matcha/Open-Generative-AI) - Formerly Open-Higgsfield-AI. The biggest web and desktop studio; cloud models through Muapi.ai. ★ 38,057 · MIT
+- [open-higgsfield](https://github.com/wide-trace/open-higgsfield) - Next.js web app with a hosted demo; needs a platform API key. ★ 7,834 · no license
+- [HeliosGen](https://github.com/SegFault42/HeliosGen) - Tauri desktop app with a Mac build; generations through kie.ai. ★ 3,462 · no license
 - [LTX Desktop](https://github.com/Lightricks/LTX-Desktop) - Lightricks' own desktop app for running LTX video models locally. ★ 2,400 · Apache-2.0
 - [BeatDesign](https://github.com/BeatAPI/BeatDesign) - Local web workspace on Node.js; generations through BeatAPI. ★ 393 · Apache-2.0
+- [Open-Higgsfield (TechBeme)](https://github.com/TechBeme/open-higgsfield) - Self-hosted multi-provider image and video studio on your own Magnific, Google AI Studio, Vertex AI, Vercel AI Gateway or Runware accounts; the hosted site is a preview only. ★ 128 · MIT
 - [Jutsu Studio for Windows and Linux](https://github.com/jutsuhq/higgsfield-desktop) - Higgsfield desktop app for Windows and Linux on Tauri: Seedance, Kling, Genjutsu and the other models with your own account or API key, a queue that runs in the background and a library on your disk. Made by the maintainers of this list. ★ 8 · MIT
 - [Kawarimi](https://github.com/jutsuhq/kawarimi-local-character-swap) - Local character swap for Windows and Linux on Wan 2.2 Animate through ComfyUI. Made by the maintainers of this list. ★ 8 · MIT
+- [higgsfree](https://github.com/l-portet/higgsfree) - Next.js web studio with a hosted site: Veo, Kling, Seedance, Nano Banana Pro and more on your own OpenRouter, fal or kie.ai key, at provider price. Keys and library stay in the browser. ★ 0 · no license
 
 ## Contributing
 

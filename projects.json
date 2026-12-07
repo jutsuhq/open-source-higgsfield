@@ -90,13 +90,6 @@
       "post": null
     },
     {
-      "repo": "Ex8-ca/openjutsu",
-      "name": "openjutsu (Ex8-ca)",
-      "category": "character-swap",
-      "summary": "Genjutsu Motion Transfer alternative running MiniMax H3 locally.",
-      "post": null
-    },
-    {
       "repo": "demoncase/kagami",
       "name": "Kagami",
       "category": "character-swap",
@@ -223,13 +216,6 @@
       "post": null
     },
     {
-      "repo": "MajoorWaldi/HyperKut-Studio",
-      "name": "HyperKut Studio",
-      "category": "studios",
-      "summary": "Local ComfyUI video studio for creating, remixing and editing video.",
-      "post": null
-    },
-    {
       "repo": "dougliell/Cheapsfield",
       "name": "Cheapsfield",
       "category": "studios",
@@ -237,7 +223,7 @@
       "post": null
     },
     {
-      "repo": "baney75/hildegard",
+      "repo": "Students-of-Local/hildegard",
       "name": "Hildegard",
       "category": "studios",
       "summary": "AI studio on your own GPU: video, voice, characters and 3D.",
@@ -249,13 +235,6 @@
       "category": "studios",
       "summary": "Open-weights studio on ComfyUI with Openjutsu, Tsukuyomi, Cinematic and Influencer apps.",
       "post": null
-    },
-    {
-      "repo": "GETHUK-BIGEMPEROR/OpenIllusion",
-      "name": "OpenIllusion",
-      "category": "studios",
-      "summary": "Turns ComfyUI workflows into one-click templates: pick one, drop in a photo, clip or sound, press Run.",
-      "post": "https://x.com/tzu_crypto/status/2115801099768832392"
     },
     {
       "repo": "leonardofrito/Directors-Cut",
@@ -300,7 +279,7 @@
       "post": "https://x.com/niutonian/status/2115458064937578621"
     },
     {
-      "repo": "PhatStraw/freefield",
+      "repo": "phatstraws/freefield",
       "name": "FreeField",
       "category": "effects",
       "summary": "Higgsfield-style viral effects as ComfyUI workflows: one photo in, one shareable clip out.",
@@ -469,7 +448,7 @@
       "post": null
     },
     {
-      "repo": "ArcSolver/shot-board",
+      "repo": "kyungmin-cho/shot-board",
       "name": "Shot Board",
       "category": "camera",
       "summary": "Write one scene, get six shots, pick a hero take and redraw the cuts from it.",
@@ -606,13 +585,6 @@
       "name": "Urban Cuts",
       "category": "ads",
       "summary": "ComfyUI App Mode clone of Higgsfield Urban Cuts: a photo plus outfits or products.",
-      "post": null
-    },
-    {
-      "repo": "ToxicLizard99/Dataset-Forge",
-      "name": "Dataset Forge",
-      "category": "characters",
-      "summary": "One face in, a full character LoRA dataset out.",
       "post": null
     },
     {
@@ -808,7 +780,7 @@
       "award": "Most Innovative"
     },
     {
-      "repo": "drowzeys/Imagination-Studio-by-keys-Wasserman",
+      "repo": "Keys-Wasserman/Imagination-Studio-by-keys-Wasserman",
       "name": "Imagination Studio",
       "category": "film",
       "summary": "Local film studio for Windows, Mac and NVIDIA Linux: plan a film like a crew, generate pictures, video with sound, voices and music, then edit and export.",
@@ -902,6 +874,160 @@
       "summary": "Audio and lip-sync retake studio: select a passage on the waveform, make or import new speech, repair the mouth with MiniMax H3 and export the full video.",
       "post": null,
       "award": "Honorable mention"
+    },
+    {
+      "repo": "nodetool-ai/nodetool",
+      "name": "NodeTool",
+      "category": "studios",
+      "summary": "Desktop AI studio for macOS, Windows and Linux: an agent turns one sentence into a storyboarded short film on a timeline where any shot can be redone, on your own API keys or local models.",
+      "post": null
+    },
+    {
+      "repo": "workingprototype/Fuobe",
+      "name": "Fuobe",
+      "category": "studios",
+      "summary": "Creative studio on ComfyUI with 108 camera motions, 255 effects and 132 one-click apps for images, video, 3D and audio, on open weights on your own GPU or with your own fal or Replicate key.",
+      "post": null
+    },
+    {
+      "repo": "ItsSNOWMOBILE/aftertake",
+      "name": "Aftertake",
+      "category": "studios",
+      "summary": "Local video studio on open-weight models and native ComfyUI workflows: generate shots, recast characters, paint effects onto real footage and cut the film, with Comfy Cloud optional per studio.",
+      "post": null
+    },
+    {
+      "repo": "Trenchplanet/mogfield",
+      "name": "MOGFIELD",
+      "category": "studios",
+      "summary": "Simple all-in-one video and image studio: add a video or a few pictures, pick a look, press Generate. Runs on Comfy Cloud with a Comfy API key or on your own ComfyUI.",
+      "post": null
+    },
+    {
+      "repo": "KadoBOT/ComfyUI-H3-Continuity-Studio",
+      "name": "H3 Continuity",
+      "category": "film",
+      "summary": "ComfyUI node pack and timeline studio for multi-shot MiniMax H3 video: visual memory across scenes and angles, story writing, and non-destructive fixes to any range of a rendered clip.",
+      "post": null
+    },
+    {
+      "repo": "hollisorg/iv-studio",
+      "name": "IV Studio",
+      "category": "film",
+      "summary": "Free desktop app for Windows, Mac and Linux that makes short films with MiniMax H3 on your own ComfyUI: recurring actors with a face and voice, quick previews, music, dialogue and a final cut. RunPod, Modal or Comfy Cloud if you lack a GPU.",
+      "post": null
+    },
+    {
+      "repo": "rookiestar28/MiniMaxH3-Studio",
+      "name": "MiniMaxH3-Studio",
+      "category": "film",
+      "summary": "MiniMax H3 studio in a ComfyUI sidebar: build an inspectable prompt, generate clips with the official H3 workflows, plan a longer video and cut it in a built-in editor.",
+      "post": null
+    },
+    {
+      "repo": "1113800942/comfy-h3md-director",
+      "name": "H3MD Director",
+      "category": "film",
+      "summary": "ComfyUI nodes for long MiniMax H3 video, 2+ minutes at 1080p in one run: a visual shot planner, seamless long takes, motion copy and redrawing only the few seconds that went wrong.",
+      "post": null
+    },
+    {
+      "repo": "spacesimeco-hue/Chain-Motion-AI-Video-Editor",
+      "name": "Frameforge",
+      "category": "film",
+      "summary": "Local browser studio for scene-based films on ComfyUI and MiniMax H3: organize references, generate and compare takes, connect motion between segments and export the finished film.",
+      "post": null
+    },
+    {
+      "repo": "afj176/open-cinema-studio",
+      "name": "Open Cinema Studio",
+      "category": "film",
+      "summary": "Open-weights take on cinema studio apps on ComfyUI: describe the world and the lead, plan shots by size, camera move and look, and it casts, frames, renders LTX video with sound and cuts the film.",
+      "post": null
+    },
+    {
+      "repo": "KantLex/NovaField",
+      "name": "NovaField",
+      "category": "film",
+      "summary": "Film studio in the browser on top of ComfyUI: write a shot, frame it, render, grade, check and cut it into a film. Builds and validates every graph for you; runs on your GPU or Comfy Cloud.",
+      "post": null
+    },
+    {
+      "repo": "harlixay7/Kinoloom",
+      "name": "Kinoloom",
+      "category": "film",
+      "summary": "Local film studio for one Windows PC with an 8 GB NVIDIA card and 64 GB of RAM: write the story, cast the people, render shots with LTX-2.5, MiniMax H3 and Qwen-Image, and join short clips into long takes.",
+      "post": null
+    },
+    {
+      "repo": "rik-python/ComfyUI-Comfy-Pro-Alpha-Generator",
+      "name": "Comfy Pro Alpha Generator",
+      "category": "effects",
+      "summary": "One ComfyUI node for VFX roto: click a subject, get a production alpha matte with clean hair and motion-blur edges. SAM3 picks what to matte, LTX-2.5 generates the edge. Native 4K, EXR out.",
+      "post": "https://www.linkedin.com/feed/update/urn:li:activity:7521344537626312706/"
+    },
+    {
+      "repo": "hashu786/ComfyUI-Tessera",
+      "name": "Tessera",
+      "category": "effects",
+      "summary": "Video upscaler for ComfyUI on MiniMax H3: refines a clip tile by tile into 2K, 4K or 8K on one consumer GPU at any length.",
+      "post": null
+    },
+    {
+      "repo": "fishfinger44/MatteDesk",
+      "name": "MatteDesk",
+      "category": "effects",
+      "summary": "Local matte and roto tool for Windows and NVIDIA: repairs damaged plate frames and cuts out several objects across a whole shot with SAM3, MatAnyone2 and LTX-2.5 Alpha Gen, with export to Nuke and After Effects.",
+      "post": null
+    },
+    {
+      "repo": "pavlovfilmdirector/ComfyUI-VFX-Suite",
+      "name": "KESHIKI VFX Studio",
+      "category": "effects",
+      "summary": "Local VFX studio inside ComfyUI on open weights: masks, depth, pose and camera track from your footage, 3D blocking, new backgrounds and characters with LTX-2.5, then composite, relight and dub. Tuned for 24 GB of VRAM.",
+      "post": null
+    },
+    {
+      "repo": "ChuckGPTX/massless",
+      "name": "Chuck S.I.",
+      "category": "ads",
+      "summary": "Free creative suite for marketing: one product photo in, ads, motion clips, mockups and social posts out, with 58 one-tap presets that render in the browser and open-weight models for video.",
+      "post": null
+    },
+    {
+      "repo": "akatz-labs/opencast-studio",
+      "name": "OpenCast Studio",
+      "category": "character-swap",
+      "summary": "App for character reference sheets, character swaps and motion transfer on your own workstation or a GPU machine over SSH, with its own Krea 2 LoRA for portraits.",
+      "post": null
+    },
+    {
+      "repo": "Nynxz/ZenTrainer",
+      "name": "ZenTrainer",
+      "category": "characters",
+      "summary": "Trains LoRAs for characters, styles and video inside ComfyUI on NVIDIA or AMD, with live previews: FLUX, Qwen Image, SDXL, MiniMax H3 and more, and the result shows up in ComfyUI's LoRA loaders.",
+      "post": null
+    },
+    {
+      "repo": "darksidewalker/DEAS",
+      "name": "DEAS",
+      "category": "canvas",
+      "summary": "Rust and Tauri desktop app for ComfyUI: images with LoRA sets and SAM masking, MiniMax H3 video and music, a prompt forge and model browser in one window, no JSON or browser tabs.",
+      "post": null
+    },
+    {
+      "repo": "l-portet/higgsfree",
+      "name": "higgsfree",
+      "category": "beyond",
+      "summary": "Next.js web studio with a hosted site: Veo, Kling, Seedance, Nano Banana Pro and more on your own OpenRouter, fal or kie.ai key, at provider price. Keys and library stay in the browser.",
+      "post": null
+    },
+    {
+      "repo": "TechBeme/open-higgsfield",
+      "name": "Open-Higgsfield (TechBeme)",
+      "category": "beyond",
+      "summary": "Self-hosted multi-provider image and video studio on your own Magnific, Google AI Studio, Vertex AI, Vercel AI Gateway or Runware accounts; the hosted site is a preview only.",
+      "post": null
     }
   ]
 }
