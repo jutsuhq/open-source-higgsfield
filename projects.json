@@ -1028,6 +1028,13 @@
       "category": "beyond",
       "summary": "Self-hosted multi-provider image and video studio on your own Magnific, Google AI Studio, Vertex AI, Vercel AI Gateway or Runware accounts; the hosted site is a preview only.",
       "post": null
+    },
+    {
+      "repo": "tenlyra-ai/ComfyUI-aiboom",
+      "name": "ComfyUI-aiboom",
+      "category": "beyond",
+      "summary": "ComfyUI custom nodes and a 1-click Higgsfield-replacement workflow for 63+ cloud video, 2K image and Suno V6 audio models (Kling 4.5, Vivix W1.2, HappyWan, Seedance 2.5, Nano Banana 3) via aiboom.ai/mcp, with server-signed quote checks and automatic refunds on failed renders.",
+      "post": null
     }
   ]
 }
