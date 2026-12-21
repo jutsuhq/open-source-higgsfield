@@ -1028,6 +1028,13 @@
       "category": "beyond",
       "summary": "Self-hosted multi-provider image and video studio on your own Magnific, Google AI Studio, Vertex AI, Vercel AI Gateway or Runware accounts; the hosted site is a preview only.",
       "post": null
+    },
+    {
+      "repo": "loruorg/looptake",
+      "name": "Looptake",
+      "category": "beyond",
+      "summary": "Open-source AI video studio with every Higgsfield feature: a production goes from a one-line brief to script, storyboard, shots, sound and edit, with the same characters in every shot. Self-host it with Docker on your own provider keys or local models through ComfyUI; Looptake Cloud is the hosted version.",
+      "post": null
     }
   ]
 }
