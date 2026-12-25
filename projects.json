@@ -1028,6 +1028,13 @@
       "category": "beyond",
       "summary": "Self-hosted multi-provider image and video studio on your own Magnific, Google AI Studio, Vertex AI, Vercel AI Gateway or Runware accounts; the hosted site is a preview only.",
       "post": null
+    },
+    {
+      "repo": "Vovala14/Jopa",
+      "name": "Jopa",
+      "category": "beyond",
+      "summary": "Free image and video studio template that turns exported ComfyUI workflows into forms on your own ComfyUI server; the hosted demo shows sample media only.",
+      "post": null
     }
   ]
 }
